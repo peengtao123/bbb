@@ -3,5 +3,8 @@ package main
 import "fmt"
 
 func main() {
-   fmt.Println("Hello, World!")
+	var a int = 10
+
+	fmt.Printf("a = %d\n", a)
+	fmt.Println("Hello, World!")
 }
