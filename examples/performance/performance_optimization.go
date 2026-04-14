@@ -231,7 +231,8 @@ func BenchmarkGoodStringConcat(b *testing.B) {
 }
 
 func main() {
-	fmt.Println("=== Go Performance Optimization Demo ===\n")
+	fmt.Println("=== Go Performance Optimization Demo ===")
+	fmt.Println()
 
 	// 打印GC统计信息
 	tuneGC()

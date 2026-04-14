@@ -6,16 +6,25 @@
 
 ```
 .
-├── README.md                           # 本文件
-├── CHEATSHEET.md                       # 速查卡片（打印版）
-├── PERFORMANCE_OPTIMIZATION_GUIDE.md   # 完整优化指南
-├── PERFORMANCE_SUMMARY.md              # 测试结果总结
-├── profiling_demo.go                   # pprof使用示例
-├── performance_optimization.go         # 优化技巧示例
-├── gc_tuning_guide.go                  # GC调优指南
-├── performance_benchmark_test.go       # 基准测试
-├── test.go                             # Hello World示例
-└── go.mod                              # Go模块配置
+├── README_LEARNING.md                    # 本文件
+├── CHEATSHEET.md                         # 速查卡片（打印版）
+├── PERFORMANCE_OPTIMIZATION_GUIDE.md     # 完整优化指南
+├── PERFORMANCE_SUMMARY.md                # 测试结果总结
+├── LEARNING_COMPLETE.md                  # 学习完成总结
+├── examples/                             # 示例代码目录
+│   ├── README.md                         # 示例使用说明
+│   ├── profiling/                        # pprof 示例
+│   │   ├── profiling_demo.go
+│   │   └── go.mod
+│   ├── performance/                      # 性能优化示例
+│   │   ├── performance_optimization.go
+│   │   ├── performance_benchmark_test.go
+│   │   └── go.mod
+│   └── gc_tuning/                        # GC 调优示例
+│       ├── gc_tuning_guide.go
+│       └── go.mod
+├── test.go                               # Hello World 示例
+└── go.mod                                # Go 模块配置
 ```
 
 ## 🎯 学习目标
@@ -34,6 +43,9 @@
 ### 1. 运行基准测试
 
 ```bash
+# 进入性能优化示例目录
+cd examples/performance
+
 # 运行所有基准测试
 go test -bench=. -benchmem
 
@@ -44,6 +56,9 @@ go test -bench=. -benchmem
 ### 2. 学习 pprof
 
 ```bash
+# 进入 profiling 示例目录
+cd examples/profiling
+
 # 生成CPU profile
 go run profiling_demo.go
 
@@ -59,10 +74,12 @@ go tool pprof cpu.prof
 ### 3. 探索优化技巧
 
 ```bash
-# 运行优化示例
+# 运行性能优化示例
+cd examples/performance
 go run performance_optimization.go
 
 # 运行GC调优指南
+cd ../gc_tuning
 go run gc_tuning_guide.go
 ```
 
